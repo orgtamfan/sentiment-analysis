@@ -1,0 +1,163 @@
+{
+  "overall": {
+    "n_subjects_complete": 600,
+    "n_raters": 3,
+    "raters": [
+      "label_1",
+      "label_2",
+      "label_3"
+    ],
+    "categories": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "cohens_kappa": {
+      "pairs": {
+        "label_1_vs_label_2": {
+          "rater1": "label_1",
+          "rater2": "label_2",
+          "n_samples": 600,
+          "kappa": 0.5483,
+          "interpretation": "Moderate (0.41 - 0.60)"
+        },
+        "label_1_vs_label_3": {
+          "rater1": "label_1",
+          "rater2": "label_3",
+          "n_samples": 600,
+          "kappa": 0.3119,
+          "interpretation": "Fair (0.21 - 0.40)"
+        },
+        "label_2_vs_label_3": {
+          "rater1": "label_2",
+          "rater2": "label_3",
+          "n_samples": 600,
+          "kappa": 0.3692,
+          "interpretation": "Fair (0.21 - 0.40)"
+        }
+      },
+      "mean_cohens_kappa": 0.4098,
+      "mean_interpretation": "Moderate (0.41 - 0.60)"
+    },
+    "fleiss_kappa": {
+      "kappa": 0.4067,
+      "interpretation": "Moderate (0.41 - 0.60)"
+    },
+    "vader_vs_consensus": {
+      "vader_column": "sentiment_suggestion",
+      "consensus_column": "sentiment_final",
+      "n_samples": 600,
+      "n_matches": 320,
+      "agreement_rate": 0.5333,
+      "agreement_percentage": "53.33%"
+    }
+  },
+  "by_game": {
+    "cs2": {
+      "n_subjects_complete": 300,
+      "n_raters": 3,
+      "raters": [
+        "label_1",
+        "label_2",
+        "label_3"
+      ],
+      "categories": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "cohens_kappa": {
+        "pairs": {
+          "label_1_vs_label_2": {
+            "rater1": "label_1",
+            "rater2": "label_2",
+            "n_samples": 300,
+            "kappa": 0.4867,
+            "interpretation": "Moderate (0.41 - 0.60)"
+          },
+          "label_1_vs_label_3": {
+            "rater1": "label_1",
+            "rater2": "label_3",
+            "n_samples": 300,
+            "kappa": 0.299,
+            "interpretation": "Fair (0.21 - 0.40)"
+          },
+          "label_2_vs_label_3": {
+            "rater1": "label_2",
+            "rater2": "label_3",
+            "n_samples": 300,
+            "kappa": 0.3288,
+            "interpretation": "Fair (0.21 - 0.40)"
+          }
+        },
+        "mean_cohens_kappa": 0.3715,
+        "mean_interpretation": "Fair (0.21 - 0.40)"
+      },
+      "fleiss_kappa": {
+        "kappa": 0.3693,
+        "interpretation": "Fair (0.21 - 0.40)"
+      },
+      "vader_vs_consensus": {
+        "vader_column": "sentiment_suggestion",
+        "consensus_column": "sentiment_final",
+        "n_samples": 300,
+        "n_matches": 161,
+        "agreement_rate": 0.5367,
+        "agreement_percentage": "53.67%"
+      }
+    },
+    "valorant": {
+      "n_subjects_complete": 300,
+      "n_raters": 3,
+      "raters": [
+        "label_1",
+        "label_2",
+        "label_3"
+      ],
+      "categories": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "cohens_kappa": {
+        "pairs": {
+          "label_1_vs_label_2": {
+            "rater1": "label_1",
+            "rater2": "label_2",
+            "n_samples": 300,
+            "kappa": 0.6049,
+            "interpretation": "Substantial (0.61 - 0.80)"
+          },
+          "label_1_vs_label_3": {
+            "rater1": "label_1",
+            "rater2": "label_3",
+            "n_samples": 300,
+            "kappa": 0.3205,
+            "interpretation": "Fair (0.21 - 0.40)"
+          },
+          "label_2_vs_label_3": {
+            "rater1": "label_2",
+            "rater2": "label_3",
+            "n_samples": 300,
+            "kappa": 0.404,
+            "interpretation": "Moderate (0.41 - 0.60)"
+          }
+        },
+        "mean_cohens_kappa": 0.4431,
+        "mean_interpretation": "Moderate (0.41 - 0.60)"
+      },
+      "fleiss_kappa": {
+        "kappa": 0.4381,
+        "interpretation": "Moderate (0.41 - 0.60)"
+      },
+      "vader_vs_consensus": {
+        "vader_column": "sentiment_suggestion",
+        "consensus_column": "sentiment_final",
+        "n_samples": 300,
+        "n_matches": 159,
+        "agreement_rate": 0.53,
+        "agreement_percentage": "53.00%"
+      }
+    }
+  }
+}
